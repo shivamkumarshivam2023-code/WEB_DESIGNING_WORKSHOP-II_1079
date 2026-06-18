@@ -95,7 +95,7 @@ function App() {
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
-                    placeholder="e.g. Akshat"
+                    placeholder="e.g. Shivam"
                   />
                   {errors.name && <span className="error-hint">⚠ {errors.name}</span>}
                 </div>
