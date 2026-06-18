@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Amazon</div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button onclick="searchProduct()">Search</button>
+        </div>
+
+        <div class="cart">
+            🛒 Cart: <span id="cartCount">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Amazon Clone</h1>
+        <p>Shop your favorite products</p>
+    </section>
+
+    <!-- Products -->
+    <section class="products">
+
+        <div class="product">
+            <img src="https://www.microsoft.com/en-in/surface/devices/surface-laptop" alt="">
+            <h3>Laptop</h3>
+            <p>₹50,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://www.google.com/imgres?q=mobile&imgurl=https%3A%2F%2Fdarlingretail.com%2Fcdn%2Fshop%2Ffiles%2FiPhone_15_Blue_Pure_Back_iPhone_15_Blue_Pure_Front_2up_Screen__WWEN_600x.jpg%3Fv%3D1695103868&imgrefurl=https%3A%2F%2Fdarlingretail.com%2Fcollections%2Fmobiles%3Fsrsltid%3DAfmBOorljRe5K-KOWBF-byjL6_-uZAsk2-zgAx9m6e93ymps0KNArjiR&docid=RyCyBfS8VtdWTM&tbnid=Lf6tfbu_G2khVM&vet=12ahUKEwjWv6eQqf2UAxUkV2wGHU8ZF9sQnPAOegQIIBAB..i&w=600&h=600&hcb=2&ved=2ahUKEwjWv6eQqf2UAxUkV2wGHU8ZF9sQnPAOegQIIBAB" alt="">
+            <h3>Mobile</h3>
+            <p>₹20,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://www.google.com/imgres?q=headphone&imgurl=https%3A%2F%2Fshop.zebronics.com%2Fcdn%2Fshop%2Ffiles%2FZeb-Thunder-pic-red-1.jpg%3Fv%3D1775653079%26width%3D1280&imgrefurl=https%3A%2F%2Fshop.zebronics.com%2Fproducts%2Fzeb-thunder%3Fsrsltid%3DAfmBOoqCoSBBgqmJxNv6PjoqL51lieYgSuoCXS2XVitXYIJnmCbRWIOK&docid=J7wzqCESleOh5M&tbnid=YWXAfeNEbFcvCM&vet=12ahUKEwjWqLWnqf2UAxUma2wGHYxQF9IQnPAOegQIHxAB..i&w=1280&h=1280&hcb=2&ved=2ahUKEwjWqLWnqf2UAxUma2wGHYxQF9IQnPAOegQIHxAB" alt="">
+            <h3>Headphones</h3>
+            <p>₹2,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://www.google.com/imgres?q=smart%20watch&imgurl=http%3A%2F%2Fgourban.in%2Fcdn%2Fshop%2Ffiles%2FPulse.jpg%3Fv%3D1749553994%26width%3D2048&imgrefurl=https%3A%2F%2Fgourban.in%2Fproducts%2Fpulse%3Fsrsltid%3DAfmBOoqA7LpqmZ6AdkFbUh7XGhN0MGHjGciF1iC9WndFueYMdaCWLLd8&docid=dcHdGeIe236QuM&tbnid=UDhzAzqU0MfIaM&vet=12ahUKEwjJ8oq8qf2UAxWjRmcHHYYtK0UQnPAOegQIGhAB..i&w=2000&h=2000&hcb=2&ved=2ahUKEwjJ8oq8qf2UAxWjRmcHHYYtK0UQnPAOegQIGhAB" alt="">
+            <h3>Smart Watch</h3>
+            <p>₹5,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
